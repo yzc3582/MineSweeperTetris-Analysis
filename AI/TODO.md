@@ -3,14 +3,14 @@
 > 动态更新本文件以记录各阶段完成度。
 
 ## 阶段 A：准备
-- [~] 克隆并检查内层仓库（主仓库已由用户克隆，334 commits，origin/upstream 均为 SSH）
-- [ ] 创建初始 `README.md`（必须在首次删除前）
-- [ ] 创建内层根目录 `.gitignore`（内层不放 `AGENTS.md`，其仅保留在外层）
-- [ ] 创建 `AI/` 分类清单（`AI/classification.md`）
-- [ ] 提交并推送到主分支 `main`
+- [x] 克隆并检查内层仓库（主仓库已由用户克隆，334 commits，origin/upstream 均为 SSH）
+- [x] 创建初始 `README.md`（必须在首次删除前）
+- [x] 创建内层根目录 `.gitignore`（内层不放 `AGENTS.md`，其仅保留在外层）
+- [x] 创建 `AI/` 分类清单（`AI/classification.md`）
+- [x] 提交并推送到主分支 `main`
 
 ## 阶段 B1：完整清理（全部分支使用 `clean/<类别>`）
-- [ ] C1 `clean/video`：清理演示视频文件（保留 3 个 `.bat` 脚本待半清理）
+- [x] C1 `clean/video`：清理演示视频文件（保留 3 个 `.bat` 脚本待半清理）
 - [ ] C2 `clean/storeimage`：清理商店宣传图片等媒体资产
 - [ ] C3 `clean/steamworks-valve`：清理 `sdk/`、`steam/`、`steam_api*.{lib,dll}` 及嵌套 Valve DLL
 - [ ] C4 `clean/thirdparty-tools`：清理 `Pngyu/`、`minizip/include/`、`minizip/lib/`
