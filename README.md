@@ -135,7 +135,7 @@ mingw64\bin\g++ -Wall -static -Os -s -flto=auto -fno-exceptions -fno-strict-alia
 | `back_pascal_c/` | 作者早期 C/Pascal 风格源码备份（保留） |
 | `language/` | 作者本地化/商店页面生成脚本与翻译结果（含作者脚本，保留） |
 | `ach/`、`icon/` | 成就与图标源图素材 |
-| `video/` | 演示/宣传视频与视频处理脚本（视频计划清理；脚本待半清理移入 `.trash/`） |
+| `video/0/ffmpeg_make.bat`、`video/1/裁剪.bat`、`video/rush/裁剪.bat` | 原作者编写的视频处理批处理脚本（待半清理移入 `.trash/video/`） |
 | `storeimage/` | Steam 商店宣传图与截图素材（计划清理） |
 | `.vs/`、`Temp/` | Visual Studio IDE 缓存与编译中间产物（计划清理） |
 | `test/`、`bugtest/`、`bugtest2/`、`bugtest3/`、`bugtest4/`、`bugtest5/`、`bugtest6/` | 运行测试目录、历史 bug 测试包与日志（计划清理） |
