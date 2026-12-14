@@ -1,0 +1,31 @@
+# 清理工作 TODO
+
+> 动态更新本文件以记录各阶段完成度。
+
+## 阶段 A：准备
+- [~] 克隆并检查内层仓库（主仓库已由用户克隆，334 commits，origin/upstream 均为 SSH）
+- [ ] 创建初始 `README.md`（必须在首次删除前）
+- [ ] 创建内层根目录 `.gitignore`（内层不放 `AGENTS.md`，其仅保留在外层）
+- [ ] 创建 `AI/` 分类清单（`AI/classification.md`）
+- [ ] 提交并推送到主分支 `main`
+
+## 阶段 B1：完整清理（全部分支使用 `clean/<类别>`）
+- [ ] C1 `clean/video`：清理演示视频文件（保留 3 个 `.bat` 脚本待半清理）
+- [ ] C2 `clean/storeimage`：清理商店宣传图片等媒体资产
+- [ ] C3 `clean/steamworks-valve`：清理 `sdk/`、`steam/`、`steam_api*.{lib,dll}` 及嵌套 Valve DLL
+- [ ] C4 `clean/thirdparty-tools`：清理 `Pngyu/`、`minizip/include/`、`minizip/lib/`
+- [ ] C5 `clean/build-intermediates`：清理 `.vs/`、`Temp/`、`icon_.rc`、`icon32.res`、`icon64.res`、`block.res`、`icon.aps`、`icon_vs.aps`
+- [ ] C6 `clean/test-residue`：清理 `test/`、`bugtest*/`
+
+## 阶段 B2：半清理（全部完整清理完成后）
+- [ ] H1 `clean/half/video`：将 3 个视频处理脚本移入 `.trash/video/...`，删除空的 `video/` 目录
+- [ ] 校验所有原作者脚本（`make.bat`、`format.bat`、`steam*.bat` 等）仍存在
+
+## 阶段 C：副仓库、同步脚本与说明
+- [ ] 生成并推送 `MineSweeperTetris-Analysis-Silm`（无上游历史，树与主仓库一致）
+- [ ] 编写并测试 `AI/sync_upstream.py`（`--dry-run` + 受控同步验证）
+- [ ] 测试记录与自动化建议写入 `AI/`
+- [ ] 最终核验并更新本 TODO
+
+## 状态日志
+- 2026-12-14：完成分类调查，创建 `AI/classification.md` 与本 TODO。

@@ -1,0 +1,12 @@
+# 本地构建中间产物（原版 make.bat 生成，可重新生成）
+*.o
+*.s
+*.ii
+*.out
+*.orig
+*args*
+main.res
+MineSweeperRush_32.exe
+MineSweeperRush_64.exe
+MineSweeperRush_debug_32.exe
+MineSweeperRush_debug_64.exe
