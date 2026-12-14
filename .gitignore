@@ -10,3 +10,8 @@ MineSweeperRush_32.exe
 MineSweeperRush_64.exe
 MineSweeperRush_debug_32.exe
 MineSweeperRush_debug_64.exe
+
+# 全清理（文件夹内已无残留）
+
+# 半清理
+# 暂缓：video/ 仍残留待半清理脚本，半清理移入 .trash/ 并删除原目录后再登记
