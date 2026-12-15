@@ -18,7 +18,7 @@
 - [x] C6 `clean/test-output`：清理 `test/`（116 files）
 
 ## 阶段 B2：半清理（全部完整清理完成后）
-- [ ] H1 `clean/half/video`：将 3 个视频处理脚本移入 `.trash/video/...`，删除空的 `video/` 目录
+- [x] H1 `clean/half/video`：将 3 个视频处理脚本移入 `.trash/video/...`，删除空的 `video/` 目录
 - [ ] H2 `clean/half/bugtest`：将 `bugtest/`、`bugtest2/`…`bugtest6/` 按原结构移入 `.trash/`，删除原目录
 - [ ] 创建并维护 `/.trash/README.md`（类似根目录 README，解释半清理含义并列出保留文件的原路径/用途）
 - [ ] 校验所有原作者脚本（`make.bat`、`format.bat`、`steam*.bat` 等）仍存在
@@ -40,3 +40,4 @@
 - 2026-12-15：完成 C4 `clean/thirdparty-tools`（45 个第三方工具/库文件），分支已推送并合并。
 - 2026-12-15：完成 C5 `clean/build-intermediates`（96 个构建中间产物/缓存文件），分支已推送并合并。
 - 2026-12-15：完成 C6 `clean/test-output`（116 个自动生成的运行测试拷贝文件），分支已推送并合并。
+- 2026-12-15：完成 H1 `clean/half/video`（3 个视频处理脚本移入 `.trash/video/`，创建 `/.trash/README.md`），分支已推送并合并。
