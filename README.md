@@ -108,8 +108,7 @@ mingw64\bin\g++ -Wall -static -Os -s -flto=auto -fno-exceptions -fno-strict-alia
 | `gencab/` | 原作者将 `data/` 打包成 `data.cab` 的 PowerShell 脚本与工作目录 |
 | `release32/`、`release64/` | 上游 32/64 位构建产物（强制保留） |
 | `Output/` | Visual Studio 构建输出目录（保留的上游构建输出） |
-| `Pngyu/` | 第三方 PNG 压缩工具（非作者原创工具，计划清理） |
-| `minizip/` | 旧实验性 minizip-ng 打包方案：`include/`、`lib/` 为第三方库（计划清理）；`lan.cpp`、`lan.zip`、`make.bat`、`release32/` 为作者旧代码/旧构建（保留） |
+| `minizip/` | 作者旧实验性 minizip-ng 打包方案残留：`lan.cpp`、`lan.zip`、`make.bat`、`release32/`（作者旧代码/旧构建，保留；第三方头文件与库已清理） |
 
 ### 4.2 文档、素材、测试与缓存
 
