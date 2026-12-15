@@ -130,7 +130,6 @@ mingw64\bin\g++ -Wall -static -Os -s -flto=auto -fno-exceptions -fno-strict-alia
 | `back_pascal_c/` | 作者早期 C/Pascal 风格源码备份（保留） |
 | `language/` | 作者本地化/商店页面生成脚本与翻译结果（含作者脚本，保留） |
 | `ach/`、`icon/` | 成就与图标源图素材 |
-| `bugtest/`、`bugtest2/`、`bugtest3/`、`bugtest4/`、`bugtest5/`、`bugtest6/` | 原作者 BUG 测试包与日志（作者自创测试，计划半清理移入 `.trash/`） |
 | `.trash/` | 半清理保留区：保存原作者自创但较次要的脚本/测试（保持原相对路径；详见 `.trash/README.md`） |
 | `README.md` | 本说明文件 |
 | `.gitignore` | 记录已清理路径及本地产物的忽略规则 |

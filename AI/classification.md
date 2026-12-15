@@ -27,7 +27,7 @@
 | 计划轮次/分支 | 路径 | 文件数 | 约大小 | 依据与用途 | 决定 |
 | --- | --- | ---: | ---: | --- | --- |
 | H1 `clean/half/video` | `video/0/ffmpeg_make.bat`、`video/1/裁剪.bat`、`video/rush/裁剪.bat` | 3 | <0.01 MB | 原作者编写的视频裁剪/合成 ffmpeg 脚本，但仅用于处理已清理的演示视频；按规则移入 `.trash/video/...`，删除空的原 `video/` 目录 | H |
-| H2 `clean/half/bugtest` | `bugtest/`、`bugtest2/`、`bugtest3/`、`bugtest4/`、`bugtest5/`、`bugtest6/` | 18 | 7.87 MB | 原作者自创的 BUG 测试压缩包与日志（`bugtest*.zip`、`test*_log.txt`），属于不清理内容里的“BUG 等的测试”；按规则保持原结构移入 `.trash/bugtest*/...`，删除原目录 | H |
+| H2 `clean/half/bugtest` | `bugtest/`、`bugtest2/`、`bugtest3/`、`bugtest4/`、`bugtest5/`、`bugtest6/` | 15 | ~7.9 MB | 原作者自创的 BUG 测试压缩包与日志（`bugtest*.zip`、`test*_log.txt`），属于不清理内容里的“BUG 等的测试”；按规则保持原结构移入 `.trash/bugtest*/...`，删除原目录 | H |
 
 > 半清理轮次需同步维护 `/.trash/README.md`：风格类似根目录 `README.md`，解释半清理是什么、为什么保留这些文件，并列出 `.trash/` 中文件的原路径、用途与来源轮次。
 >
