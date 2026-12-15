@@ -47,7 +47,7 @@
 | `LICENSE`、`.gitattributes` | 2 | ~0.03 MB | GPL-3.0 许可与 Git 属性 |
 | `readme.txt`、`help.txt`、`guide.txt`、`guide_.txt`、`about.txt`、`description.txt`、`achievement.txt`、`MineSweeperRush 更新.txt`、`note.txt`、`bugrepair.txt`、`steamapi.txt`、`去版权清单.txt` | 12 | ~0.03 MB | 作者游戏/成就说明、更新日志、开发备忘与心路历程（含 `note.txt`、`bugrepair.txt`，按规则不移动不删除） |
 | `自动扫雷程序研究进展.pdf`、`time.xlsx`、`minecraft.png` | 3 | ~1.0 MB | 研究资料/表格/杂项素材，归属或用途不确定，按“难以确定保留”处理 |
-| `display.pp` | 1 | ~0.10 MB | 原作者 Pascal Display 单元源码（2014，GDI+ 绘图/窗口实现），属作者自创源码，保留 |
+| `display.pp` | 1 | ~0.10 MB | 原作者 Pascal Display 单元源码（文件头：Copyright 2014，更新时间 2017-12-07；类似 Free Pascal `Graph` 单元，使用 GDI+ 绘图/窗口/音频/输入事件），属作者自创源码，保留 |
 | `disp.dll` | 1 | ~0.11 MB | 由 `display.pp` 编译的旧 Pascal Display 运行时 DLL；当前工程不引用，但旧备份脚本 `back_pascal_c/make.bat` 仍复制它，作为作者历史构建产物保守保留 |
 | `back_pascal_c/` | 14 | ~0.55 MB | 原作者早期源码备份（含旧 `make.bat`、`MineSweeperTetris.exe`），属于作者代码/历史，保留 |
 | `language/` | 377 | ~1.95 MB | 原作者本地化/Steam 商店页面生成脚本（`*.ps1`）与生成结果，含作者自创脚本，保守保留 |

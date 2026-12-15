@@ -42,4 +42,4 @@
 - 2026-12-15：完成 C6 `clean/test-output`（116 个自动生成的运行测试拷贝文件），分支已推送并合并。
 - 2026-12-15：完成 H1 `clean/half/video`（3 个视频处理脚本移入 `.trash/video/`，创建 `/.trash/README.md`），分支已推送并合并。
 - 2026-12-15：完成 H2 `clean/half/bugtest`（6 个目录、15 个 BUG 测试文件移入 `.trash/bugtest*/`，更新 `/.trash/README.md`），分支已推送并合并。
-- 2026-12-15：复核 `display.pp` / `disp.dll`：确认 `display.pp` 为原作者 Pascal Display 单元源码，`disp.dll` 为其旧编译产物；按保守原则保留并更新 README/分类说明。
+- 2026-12-15：复核 `display.pp` / `disp.dll`：确认 `display.pp` 为原作者 2014~2017 年的 Pascal Display 运行时单元源码（文件头标注 Copyright 2014、更新 2017-12-07），`disp.dll` 为其旧编译产物；按保守原则保留并更新 README/分类说明。

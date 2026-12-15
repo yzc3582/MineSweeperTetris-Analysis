@@ -127,7 +127,7 @@ mingw64\bin\g++ -Wall -static -Os -s -flto=auto -fno-exceptions -fno-strict-alia
 | `自动扫雷程序研究进展.pdf` | 自动扫雷研究资料（非编译内容，保留） |
 | `time.xlsx` | 作者时间/计划表格（归属不确定，保留） |
 | `minecraft.png` | 杂项素材（归属不确定，保留） |
-| `display.pp` | 原作者 Pascal Display 单元源码（2014，GDI+ 绘图/窗口实现；保留历史源码） |
+| `display.pp` | 原作者 Pascal Display 单元源码（文件头：Copyright 2014，更新时间 2017-12-07；类似 Free Pascal `Graph` 单元，使用 GDI+ 创建窗口/绘图/播放音频/输入事件；保留历史源码） |
 | `disp.dll` | 由 `display.pp` 编译的旧 Pascal Display 运行时 DLL；当前 VS/MinGW 工程已改用 `disp.cpp/h` 不再引用，但 `back_pascal_c/make.bat` 等旧脚本/历史构建提及，按保守原则保留 |
 | `back_pascal_c/` | 作者早期 C/Pascal 风格源码备份（保留） |
 | `language/` | 作者本地化/商店页面生成脚本与翻译结果（含作者脚本，保留） |
