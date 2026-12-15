@@ -34,7 +34,7 @@
 
 - **Visual Studio 2022**（平台工具集 `v143`）与 Windows 10 SDK，使用 `MineSweeperRush.sln` / `MineSweeperRush.vcxproj`。
 - **MinGW-w64**（32 位与 64 位 g++、windres），使用根目录 `make.bat`。仓库中的 `mingw32`、`mingw64` 是 Git symlink，指向作者机器的 `G:/Program Files/mingw` 与 `G:/Program Files/mingw64`；在 Windows 未启用 symlink 时可能被检出为内容为路径的普通文本文件，需要自行准备对应工具链。
-- **Steamworks 依赖**：源码 `steam.h` 包含 `steam/steam_api.h`；工程链接 `steam_api.lib`（Win32）/ `steam_api64.lib`（x64）并复制 `steam_api.dll`/`steam_api64.dll`。这些 Valve 专有文件在清理后不再随仓库分发，编译前需自行从 Steamworks 官方 SDK 获取并按原路径补齐（`steam/` 头文件目录、根目录对应 `.lib`/`.dll`）。
+- **Steamworks 依赖（已清理）**：源码 `steam.h` 包含 `steam/steam_api.h`；工程链接 `steam_api.lib`（Win32）/ `steam_api64.lib`（x64）并复制 `steam_api.dll`/`steam_api64.dll`。这些 Valve 专有文件（`steam/`、`sdk/`、根目录 `steam_api*.lib`/`.dll`、`minizip/release32/steam_api.dll`）已按版权/许可原因从仓库清理，不随仓库分发；编译前需自行从 Steamworks 官方 SDK 获取并按原路径补齐（`steam/` 头文件目录、根目录对应 `.lib`/`.dll`）；使用 `steam*.bat` 打包脚本时也需自行补齐 `sdk/`。
 - 运行时依赖：`data.cab`、`steam_appid.txt`、`steam_api*.dll` 与可执行文件位于同一目录；`data.cab` 由 `data/` 经 `gencab/gencab.ps1` 生成。
 - 链接库：`msimg32`、`winmm`、`gdiplus`、`setupapi`（以及上述 Steam 库）。
 
@@ -108,9 +108,6 @@ mingw64\bin\g++ -Wall -static -Os -s -flto=auto -fno-exceptions -fno-strict-alia
 | `gencab/` | 原作者将 `data/` 打包成 `data.cab` 的 PowerShell 脚本与工作目录 |
 | `release32/`、`release64/` | 上游 32/64 位构建产物（强制保留） |
 | `Output/` | Visual Studio 构建输出目录（保留的上游构建输出） |
-| `steam/` | Valve Steamworks 头文件与库目录（被 `steam.h` 包含；Valve 版权外部依赖，计划清理） |
-| `sdk/` | Valve Steamworks SDK（`public/`、`redistributable_bin/`、`tools/ContentBuilder` 等；外部套件，计划清理） |
-| `steam_api.dll`、`steam_api.lib`、`steam_api64.dll`、`steam_api64.lib` | Valve Steamworks 运行时 DLL 与导入库（外部依赖，计划清理） |
 | `Pngyu/` | 第三方 PNG 压缩工具（非作者原创工具，计划清理） |
 | `minizip/` | 旧实验性 minizip-ng 打包方案：`include/`、`lib/` 为第三方库（计划清理）；`lan.cpp`、`lan.zip`、`make.bat`、`release32/` 为作者旧代码/旧构建（保留） |
 
