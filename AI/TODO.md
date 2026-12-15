@@ -25,7 +25,7 @@
 
 ## 阶段 C：副仓库、同步脚本与说明
 - [ ] 生成并推送 `MineSweeperTetris-Analysis-Silm`（无上游历史，树与主仓库一致）
-- [ ] 编写并测试 `AI/sync_upstream.py`（`--dry-run` + 受控同步验证）
+- [ ] 编写并测试 `AI/sync_upstream.py`（`--dry-run` + 受控同步验证；考虑将命中半清理规则的变更映射到 `.trash/`）
 - [ ] 测试记录与自动化建议写入 `AI/`
 - [ ] 最终核验并更新本 TODO
 
