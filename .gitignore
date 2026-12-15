@@ -20,6 +20,9 @@ MineSweeperRush_debug_64.exe
 /steam_api64.dll
 /steam_api64.lib
 /minizip/release32/steam_api.dll
+/Pngyu/
+/minizip/include/
+/minizip/lib/
 
 # 半清理
 # 暂缓：video/ 仍残留待半清理脚本，半清理移入 .trash/ 并删除原目录后再登记
