@@ -52,7 +52,7 @@
 
 ### 3.3 MinGW 编译步骤
 
-在仓库根目录执行 `make.bat` 会调用 `mingw32\bin`/`mingw64\bin` 的 `windres` 与 `g++`，生成 32/64 位程序并打包到 `release32/`、`release64/`。**注意**：`make.bat` 会删除并重建 `release32/`、`release64/`，覆盖 `version.h`、`icon_.rc`、`icon32.res`、`icon64.res`，最后还会启动 `test/` 下的程序；不希望改动上游构建时，请在临时分支/临时副本中执行，或手工执行其中的 `windres`/`g++` 命令并输出到临时目录。
+在仓库根目录执行 `make.bat` 会调用 `mingw32\bin`/`mingw64\bin` 的 `windres` 与 `g++`，生成 32/64 位程序并打包到 `release32/`、`release64/`。**注意**：`make.bat` 会删除并重建 `release32/`、`release64/`，覆盖 `version.h`，重新生成 `icon_.rc`、`icon32.res`、`icon64.res`，最后还会启动 `test/` 下的程序；不希望改动上游构建时，请在临时分支/临时副本中执行，或手工执行其中的 `windres`/`g++` 命令并输出到临时目录。
 
 `make.bat` 的核心编译命令（原文摘录）：
 
@@ -99,8 +99,7 @@ mingw64\bin\g++ -Wall -static -Os -s -flto=auto -fno-exceptions -fno-strict-alia
 | `format.bat` | 原作者 astyle 代码格式化脚本 |
 | `steam.bat`、`steambuild.bat`、`steambuild_test.bat` | 原作者 Steam 启动与打包脚本（保留） |
 | `mingw32`、`mingw64` | 指向 MinGW 工具链目录的 Git symlink 文件 |
-| `icon.rc`、`icon_vs.rc`、`icon_.rc`、`icon32.res`、`icon64.res`、`block.res` | 图标与版本资源脚本/已编译资源 |
-| `icon.aps`、`icon_vs.aps` | Visual Studio 资源编辑器缓存文件 |
+| `icon.rc`、`icon_vs.rc` | 图标与版本资源脚本（资源编译源文件） |
 | `MineSweeperRush.ico`、`MineSweeperRush_old.ico`、`icon/` | 图标文件与图标源图素材 |
 | `appid.txt`、`steam_appid.txt` | Steam appid 记录与本地测试用 appid（`3665840`） |
 | `data/` | 运行时资源源目录（`lan/`、`mid/`、`png/`、`wav/`） |
@@ -132,7 +131,6 @@ mingw64\bin\g++ -Wall -static -Os -s -flto=auto -fno-exceptions -fno-strict-alia
 | `language/` | 作者本地化/商店页面生成脚本与翻译结果（含作者脚本，保留） |
 | `ach/`、`icon/` | 成就与图标源图素材 |
 | `video/0/ffmpeg_make.bat`、`video/1/裁剪.bat`、`video/rush/裁剪.bat` | 原作者编写的视频处理批处理脚本（待半清理移入 `.trash/video/`） |
-| `.vs/`、`Temp/` | Visual Studio IDE 缓存与编译中间产物（计划清理） |
 | `test/` | `make.bat` 自动重建的运行测试目录拷贝（计划清理） |
 | `bugtest/`、`bugtest2/`、`bugtest3/`、`bugtest4/`、`bugtest5/`、`bugtest6/` | 原作者 BUG 测试包与日志（作者自创测试，计划半清理移入 `.trash/`） |
 | `README.md` | 本说明文件 |

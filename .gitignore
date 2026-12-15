@@ -23,6 +23,14 @@ MineSweeperRush_debug_64.exe
 /Pngyu/
 /minizip/include/
 /minizip/lib/
+/.vs/
+/Temp/
+/icon_.rc
+/icon32.res
+/icon64.res
+/block.res
+/icon.aps
+/icon_vs.aps
 
 # 半清理
 # 暂缓：video/ 仍残留待半清理脚本，半清理移入 .trash/ 并删除原目录后再登记
