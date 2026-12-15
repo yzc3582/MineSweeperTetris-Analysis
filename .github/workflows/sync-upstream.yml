@@ -1,0 +1,34 @@
+name: Sync upstream (axpokl -> this repo)
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 3 * * 1'   # 每周一 03:00 UTC（北京时间周一 11:00）
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout this repo via SSH
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+          ssh-key: ${{ secrets.SSH_PRIVATE_KEY }}
+
+      - name: Ensure origin uses SSH
+        run: git remote set-url origin git@github.com:${{ github.repository }}.git
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Preview upstream changes (dry-run)
+        run: python AI/sync_upstream.py --dry-run
+
+      - name: Sync upstream and push
+        run: python AI/sync_upstream.py --push
