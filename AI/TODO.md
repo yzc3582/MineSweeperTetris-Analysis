@@ -15,7 +15,7 @@
 - [x] C3 `clean/steamworks-valve`：清理 `sdk/`、`steam/`、`steam_api*.{lib,dll}` 及嵌套 Valve DLL（569 files）
 - [x] C4 `clean/thirdparty-tools`：清理 `Pngyu/`、`minizip/include/`、`minizip/lib/`（45 files）
 - [x] C5 `clean/build-intermediates`：清理 `.vs/`、`Temp/`、`icon_.rc`、`icon32.res`、`icon64.res`、`block.res`、`icon.aps`、`icon_vs.aps`（96 files）
-- [ ] C6 `clean/test-output`：清理 `test/`
+- [x] C6 `clean/test-output`：清理 `test/`（116 files）
 
 ## 阶段 B2：半清理（全部完整清理完成后）
 - [ ] H1 `clean/half/video`：将 3 个视频处理脚本移入 `.trash/video/...`，删除空的 `video/` 目录
@@ -39,3 +39,4 @@
 - 2026-12-15：完成 C3 `clean/steamworks-valve`（569 个 Valve/Steamworks 外部文件），分支已推送并合并。
 - 2026-12-15：完成 C4 `clean/thirdparty-tools`（45 个第三方工具/库文件），分支已推送并合并。
 - 2026-12-15：完成 C5 `clean/build-intermediates`（96 个构建中间产物/缓存文件），分支已推送并合并。
+- 2026-12-15：完成 C6 `clean/test-output`（116 个自动生成的运行测试拷贝文件），分支已推送并合并。

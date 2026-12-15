@@ -131,7 +131,6 @@ mingw64\bin\g++ -Wall -static -Os -s -flto=auto -fno-exceptions -fno-strict-alia
 | `language/` | 作者本地化/商店页面生成脚本与翻译结果（含作者脚本，保留） |
 | `ach/`、`icon/` | 成就与图标源图素材 |
 | `video/0/ffmpeg_make.bat`、`video/1/裁剪.bat`、`video/rush/裁剪.bat` | 原作者编写的视频处理批处理脚本（待半清理移入 `.trash/video/`） |
-| `test/` | `make.bat` 自动重建的运行测试目录拷贝（计划清理） |
 | `bugtest/`、`bugtest2/`、`bugtest3/`、`bugtest4/`、`bugtest5/`、`bugtest6/` | 原作者 BUG 测试包与日志（作者自创测试，计划半清理移入 `.trash/`） |
 | `README.md` | 本说明文件 |
 | `.gitignore` | 记录已清理路径及本地产物的忽略规则 |
