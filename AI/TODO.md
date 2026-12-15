@@ -15,10 +15,12 @@
 - [ ] C3 `clean/steamworks-valve`：清理 `sdk/`、`steam/`、`steam_api*.{lib,dll}` 及嵌套 Valve DLL
 - [ ] C4 `clean/thirdparty-tools`：清理 `Pngyu/`、`minizip/include/`、`minizip/lib/`
 - [ ] C5 `clean/build-intermediates`：清理 `.vs/`、`Temp/`、`icon_.rc`、`icon32.res`、`icon64.res`、`block.res`、`icon.aps`、`icon_vs.aps`
-- [ ] C6 `clean/test-residue`：清理 `test/`、`bugtest*/`
+- [ ] C6 `clean/test-output`：清理 `test/`
 
 ## 阶段 B2：半清理（全部完整清理完成后）
 - [ ] H1 `clean/half/video`：将 3 个视频处理脚本移入 `.trash/video/...`，删除空的 `video/` 目录
+- [ ] H2 `clean/half/bugtest`：将 `bugtest/`、`bugtest2/`…`bugtest6/` 按原结构移入 `.trash/`，删除原目录
+- [ ] 创建并维护 `/.trash/README.md`（类似根目录 README，解释半清理含义并列出保留文件的原路径/用途）
 - [ ] 校验所有原作者脚本（`make.bat`、`format.bat`、`steam*.bat` 等）仍存在
 
 ## 阶段 C：副仓库、同步脚本与说明
@@ -26,6 +28,9 @@
 - [ ] 编写并测试 `AI/sync_upstream.py`（`--dry-run` + 受控同步验证）
 - [ ] 测试记录与自动化建议写入 `AI/`
 - [ ] 最终核验并更新本 TODO
+
+## 阶段 D：清理完成后的可选后续
+- [ ] 评估第三仓库 Extra-Assets（示例视频、Steam 图片等美术素材，从清理前仓库状态/上游历史扒出）
 
 ## 状态日志
 - 2026-12-14：完成分类调查，创建 `AI/classification.md` 与本 TODO。
