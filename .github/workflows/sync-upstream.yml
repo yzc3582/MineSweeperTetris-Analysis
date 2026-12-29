@@ -12,9 +12,6 @@ jobs:
   sync:
     runs-on: ubuntu-latest
     steps:
-      - name: Set Git User
-        uses: git-actions/set-user@v1.0.0
-
       - name: Checkout this repo via SSH
         uses: actions/checkout@v4
         with:
@@ -24,6 +21,9 @@ jobs:
 
       - name: Ensure origin uses SSH
         run: git remote set-url origin git@github.com:${{ github.repository }}.git
+
+      - name: Set Git User
+        uses: git-actions/set-user@v1.0.0
 
       - name: Set up Python
         uses: actions/setup-python@v5
