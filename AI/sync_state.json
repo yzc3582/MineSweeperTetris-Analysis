@@ -4,6 +4,1838 @@
   "upstream_branch": "main",
   "target_branch": "main",
   "target": "git@github.com:yzc3582/MineSweeperTetris-Analysis.git",
-  "last_synced_upstream": "bb59da4a8450542745733694f903f09d1560711a",
-  "history": []
+  "last_synced_upstream": "c6330b4149005e554ed1a298775b4ce8e29cda14",
+  "history": [
+    {
+      "upstream_commit": "c6330b4149005e554ed1a298775b4ce8e29cda14",
+      "subject": "64bit",
+      "dropped_paths": [
+        {
+          "path": "block.res",
+          "reason": "full"
+        },
+        {
+          "path": "icon32.res",
+          "reason": "full"
+        },
+        {
+          "path": "icon64.res",
+          "reason": "full"
+        },
+        {
+          "path": "icon_.rc",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_00.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_01.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_02.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_03.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_04.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_05.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_06.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_07.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_08.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_09.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_0a.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_0b.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_0c.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_0d.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_0e.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_0f.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_10.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_11.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_12.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_13.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_14.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_15.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_16.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_17.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_18.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_19.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_1a.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_1b.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_1c.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_1d.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_1e.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_1f.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_20.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_21.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_22.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_23.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_24.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_25.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_26.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_27.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_28.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_29.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_2a.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_2b.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_2c.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_2d.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_2e.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_2f.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_30.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_31.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_32.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_33.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_34.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_35.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_36.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_37.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_38.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_39.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_3a.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_3b.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_3c.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_3d.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_3e.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_3f.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_40.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_41.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_42.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_43.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_44.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_45.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_46.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_47.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_48.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_49.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_4a.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_4b.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_4c.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_4d.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_4e.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_4f.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_50.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_51.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_52.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_53.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_54.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_55.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_56.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_57.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_58.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_59.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_5a.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_5b.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_5c.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_5d.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_5e.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_5f.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_60.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_61.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_62.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_63.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_64.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_65.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_66.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_67.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_68.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_69.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_6a.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_6b.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_6c.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_6d.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_6e.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_6f.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_70.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_71.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_72.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_73.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_74.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_75.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_76.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_77.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_78.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_79.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_7a.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_7b.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_7c.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_7d.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_7e.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_7f.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_80.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_81.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_82.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_83.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_84.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_85.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_86.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_87.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_88.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_89.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_8a.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_8b.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_8c.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_8d.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_8e.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_8f.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_90.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_91.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_92.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_93.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_94.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_95.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_96.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_97.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_98.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_99.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_9a.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_9b.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_9c.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_9d.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_9e.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_9f.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_a0.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_a1.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_a2.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_a3.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_a4.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_a5.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_a6.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_a7.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_a8.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_a9.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_aa.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_ab.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_ac.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_ad.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_ae.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_af.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_b0.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_b1.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_b2.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_b3.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_b4.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_b5.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_b6.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_b7.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_b8.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_b9.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_ba.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_bb.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_bc.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_bd.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_be.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_bf.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_c0.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_c1.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_c2.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_c3.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_c4.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_c5.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_c6.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_c7.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_c8.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_c9.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_ca.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_cb.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_cc.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_cd.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_ce.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_cf.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_d0.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_d1.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_d2.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_d3.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_d4.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_d5.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_d6.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_d7.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_d8.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_d9.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_da.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_db.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_dc.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_dd.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_de.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_df.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_e0.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_e1.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_e2.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_e3.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_e4.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_e5.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_e6.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_e7.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_e8.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_e9.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_ea.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_eb.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_ec.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_ed.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_ee.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_ef.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_f0.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_f1.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_f2.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_f3.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_f4.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_f5.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_f6.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_f7.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_f8.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_f9.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_fa.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_fb.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_fc.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_fd.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_fe.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/appinfo/appinfo_ff.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/appcache/packageinfo.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/bin/steamservice.dll",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/bin/steamservice.exe",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/config/config.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/crashhandler.dll",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/crashhandler.dll.old",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/crashhandler64.dll",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/crashhandler64.dll.old",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/logs/appinfo_log.txt",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/logs/bootstrap_log.txt",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/logs/cloud_log.txt",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/logs/configstore_log.txt",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/logs/connection_log.txt",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/logs/console_log.txt",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/logs/content_log.txt",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/logs/librarysharing_log.txt",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/logs/parental_log.txt",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/logs/shader_log.txt",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/logs/workshop_log.txt",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/package/steam_cmd_win64.installed",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/package/steam_cmd_win64.manifest",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/package/steamcmd_bins_win64.zip.vz.0b397caaf1972d6d9ea99e708a29fe7b7245af80_14897604",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/package/steamcmd_bins_win64.zip.vz.286a042e4c2d36f948a5bc5f9f1333402d5226ff_16637887",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/package/steamcmd_public_all.zip.ea97f8fd711e4ae492274da96e83bf31eb804528",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/package/steamcmd_public_all.zip.ccb216420028dee689e89677c4064ffda6b75439",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/package/steamcmd_siteserverui_win64.zip.vz.ae76ac5cd77df1c21b7e744cc74616e3798c5acc_10791814",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/package/steamcmd_siteserverui_win64.zip.vz.94ae7ef868981f692114685b90375f6386286a3d_11247923",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/package/steamcmd_steamerrorreporter_win64.zip.9034ac18b09b24cd4d70b4afa240e471fc3e8cae",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/package/steamcmd_steamerrorreporter_win64.zip.f8111a1a9950efdae0c1ea15acf6e0babf217580",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/package/steamcmd_steamservice_win64.zip.vz.1dc64a3f0db9072730e8c66121cb09afb96f0636_2036744",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/package/steamcmd_steamservice_win64.zip.vz.47b0cf2f293a1f72ff14196c95590ae9a5b93547_2719875",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/package/steamcmd_win64.zip.vz.aed03666054561a199a7de0726bfd16dbd8a8b9e_2028363",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/package/steamcmd_win64.zip.vz.b21abe7c44594589c845af940318e47bda65ea90_2555246",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/public/steambootstrapper_finnish.txt",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/public/steambootstrapper_malay.txt",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/public/steambootstrapper_spanish.txt",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/public/steambootstrapper_tchinese.txt",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/css/chunk~7c8d31ab0c.css",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/css/main.css",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/index.html",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/1151.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/1498.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/1595.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/1864.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/1891.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/1939.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/196.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/200.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/2165.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/2269.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/2889.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/295.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/3380.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/3518.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/3723.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/3789.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/3800.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/3907.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/4111.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/4230.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/4289.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/4419.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/4468.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/4625.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/465.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/4725.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/4732.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/4750.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/4792.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/488.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/4955.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/4978.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/5040.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/5088.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/5191.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/5233.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/5291.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/5436.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/559.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/5777.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/5802.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/6512.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/6556.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/6736.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/6752.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/7246.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/7263.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/7885.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/815.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/8476.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/8499.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/8564.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/8765.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/8876.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/9274.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/9574.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/9668.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/9745.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/9845.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/9850.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/9863.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~010e73650f.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~03d264b033.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~0f57c31bf7.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~12a0e1095b.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~137e9a177c.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~1f31a4c102.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~2df11ae4cf.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~31ecfd9962.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~3e2da57f34.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~458f3d924f.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~474b83d552.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~48154d369e.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~4eaab11f02.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~527929745a.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~52ce97b513.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~55e8be5d1d.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~5691e43cac.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~56c7b1d32b.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~56e88f3973.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~57285b7ef9.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~595181e31c.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~5a3b64cc81.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~5c8086e6db.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~5ff3a3e116.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~63c878ad76.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~64dad12ad8.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~67357ebbc5.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~67b3ea481a.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~6f35984f93.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~6fedc1684d.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~7c69c31f4d.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~7f188ebd5c.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~7fa63c42ed.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~8125ec8da5.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~840f0d23ee.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~8497bd1c12.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~862bcf150f.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~8a3a66fc04.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~90c393a7ba.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~973f36583a.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~97920d858d.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~985df93161.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~9db4addb82.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~acf1e1fa53.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~b456a51795.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~b68bb1e4b8.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~bfe8bd899d.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~c09c732a26.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~cbb4d4b934.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~cfbf22a310.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~d651e68968.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~d9c5eac475.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~da0870b77d.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~dd0c562254.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~e6fe031a56.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~e8eadbb2b4.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~e95e086803.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~ea65e6d803.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~edd1b7bc4b.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~ee31a73933.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~fd64bdf6d8.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~fee5cc5721.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/chunk~ff7d7748af.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/libraries~b28b7af69.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/licenses.txt",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/main.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/siteserverui/js/manifest.js",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/steam.dll",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/steamclient.dll",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/steamclient64.dll",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/steamcmd.exe",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/steamcmd.exe.old",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/steamconsole64.dll",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/steamerrorreporter.exe",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/tier0_s.dll",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/tier0_s64.dll",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/update_hosts_cached.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/userdata/214053662/7/remote/sharedconfig.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/userdata/214053662/7/remotecache.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/userdata/214053662/config/licensecache",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/userdata/214053662/config/localconfig.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/vstdlib_s.dll",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/builder/vstdlib_s64.dll",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/content/MineSweeperRush.exe",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/content/MineSweeperRush32.exe",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/content/MineSweeperRush64.exe",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/content/steam_api64.dll",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/output/app_build_3665840.log",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/output/depot_build_3665841.log",
+          "reason": "full"
+        },
+        {
+          "path": "sdk/tools/ContentBuilder/output/depot_build_3665841.vdf",
+          "reason": "full"
+        },
+        {
+          "path": "test/MineSweeperRush.exe",
+          "reason": "full"
+        },
+        {
+          "path": "test/MineSweeperRush32.exe",
+          "reason": "full"
+        },
+        {
+          "path": "test/MineSweeperRush64.exe",
+          "reason": "full"
+        },
+        {
+          "path": "test/steam_api64.dll",
+          "reason": "full"
+        }
+      ],
+      "half_clean_changes": []
+    }
+  ]
 }
