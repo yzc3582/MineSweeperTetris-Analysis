@@ -12,6 +12,9 @@ jobs:
   sync:
     runs-on: ubuntu-latest
     steps:
+      - name: Set Git User
+        uses: git-actions/set-user@v1.0.0
+
       - name: Checkout this repo via SSH
         uses: actions/checkout@v4
         with:
